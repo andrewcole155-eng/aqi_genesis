@@ -1,0 +1,67 @@
+/home/andrew/miniconda3/envs/tf_noavx/lib/python3.9/site-packages/bs4/css.py:40: UserWarning: The soupsieve package is not installed. CSS selectors cannot be used.
+  warnings.warn(
+17:00:19 - --- Starting Grand Unified Data Ingestion ---
+17:00:19 - Fetching Physics Engine Inputs (Job Losers, Income, Hours)...
+17:00:27 - Fetching US Core Macro...
+17:00:57 - Fetching Global Policy Inputs...
+17:02:03 - Fetching Market Internals...
+17:02:30 - 💾 Saved fresh data to local cache.
+17:02:30 - Initializing Continuous Cole Pulse Physics Engine...
+17:02:30 - Running Multivariate LSTM Forecast (CPU Execution)...
+17:02:32 - Loaded cached LSTM weights.
+17:02:38 - Generating Grand Unified Dashboard (Macro + Physics + 3D)...
+17:02:58 - Chromium init'ed with kwargs {}
+17:02:58 - Found chromium path: /home/andrew/miniconda3/envs/tf_noavx/lib/python3.9/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+17:02:58 - Temp directory created: /tmp/tmpc3svai6o.
+17:02:58 - Opening browser.
+17:02:58 - Temp directory created: /tmp/tmpm1e8zoei.
+17:02:58 - Temporary directory at: /tmp/tmpm1e8zoei
+17:03:08 - Closing browser.
+17:03:08 - Closing browser.
+17:03:08 - TemporaryDirectory.cleanup() worked.
+17:03:08 - shutil.rmtree worked.
+17:03:08 - TemporaryDirectory.cleanup() worked.
+17:03:08 - shutil.rmtree worked.
+17:03:08 - TemporaryDirectory.cleanup() worked.
+17:03:08 - shutil.rmtree worked.
+17:03:08 - Chromium init'ed with kwargs {}
+17:03:08 - Found chromium path: /home/andrew/miniconda3/envs/tf_noavx/lib/python3.9/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+17:03:08 - Temp directory created: /tmp/tmp21_xvdoc.
+17:03:08 - Opening browser.
+17:03:08 - Temp directory created: /tmp/tmpnqlozpm_.
+17:03:09 - Temporary directory at: /tmp/tmpnqlozpm_
+17:03:20 - Closing browser.
+17:03:20 - Closing browser.
+17:03:20 - TemporaryDirectory.cleanup() worked.
+17:03:20 - shutil.rmtree worked.
+17:03:20 - TemporaryDirectory.cleanup() worked.
+17:03:20 - shutil.rmtree worked.
+17:03:20 - TemporaryDirectory.cleanup() worked.
+17:03:20 - shutil.rmtree worked.
+17:03:21 - Chromium init'ed with kwargs {}
+17:03:21 - Found chromium path: /home/andrew/miniconda3/envs/tf_noavx/lib/python3.9/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+17:03:21 - Temp directory created: /tmp/tmp1xu9jayk.
+17:03:21 - Opening browser.
+17:03:21 - Temp directory created: /tmp/tmpb5prxpmb.
+17:03:21 - Temporary directory at: /tmp/tmpb5prxpmb
+17:03:32 - Closing browser.
+17:03:32 - Closing browser.
+17:03:32 - TemporaryDirectory.cleanup() worked.
+17:03:32 - shutil.rmtree worked.
+17:03:33 - TemporaryDirectory.cleanup() worked.
+17:03:33 - shutil.rmtree worked.
+17:03:33 - TemporaryDirectory.cleanup() worked.
+17:03:33 - shutil.rmtree worked.
+17:03:33 - ✅ Saved high-res static PNGs for Substack export.
+17:03:33 - Saved AQI_Unified.html and standalone AQI_3d_physics_model.html
+17:03:33 - Generating Two-Tiered Substack Briefing (Free vs Paid)...
+17:03:34 - ✅ Substack Draft generated: /home/andrew/.ssh/Trading/AQI_Genesis/Substack_Draft_20261231.md
+17:03:34 - 💾 Pushing live data matrix to SaaS Database (Streamlit backend)...
+17:03:34 - ✅ SaaS Database updated. The AQI Genesis Streamlit Terminal is now live.
+17:03:57 - ✅ Briefing Sent Successfully.
+17:03:57 - TemporaryDirectory.cleanup() worked.
+17:03:57 - shutil.rmtree worked.
+17:03:57 - TemporaryDirectory.cleanup() worked.
+17:03:57 - shutil.rmtree worked.
+17:03:57 - TemporaryDirectory.cleanup() worked.
+17:03:57 - shutil.rmtree worked.
