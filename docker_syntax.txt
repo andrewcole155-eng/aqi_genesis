@@ -1,0 +1,45 @@
+#To View all docker images
+docker images
+
+#Prune dangling images
+docker image prune
+
+# The -d flag stands for "detached" mode, which gives you your terminal back while the containers run in the background.
+docker compose up -d
+
+#Stop the stack and remove the containers/networks:
+docker compose down
+
+#Rebuild the stack after changing your Python code:
+docker compose up -d --build
+
+#Rebuild the stack for a particular service after changing your Python code:
+docker compose up -d --build dashboard
+
+#Remove the old cached image
+docker compose build --no-cache
+
+#Check the status of all your containers:
+docker compose ps
+
+NAME                   IMAGE              COMMAND                  SERVICE            
+aqi_agent_swarm        aqi_genesis_base   "python agent_swarm.…"   agent-swarm       
+aqi_causal_engine      aqi_genesis_base   "python causal_infer…"   causal-engine          
+aqi_core_clock         aqi_genesis_base   "python core_clock.py"   core-clock       
+aqi_dashboard          aqi_genesis_base   "python dashboard.py"    dashboard          
+aqi_exchange_service   aqi_genesis_base   "python exchange_ser…"   exchange-service   
+aqi_redis              redis:alpine       "docker-entrypoint.s…"   redis              
+aqi_rl_alpha           aqi_genesis_base   "python rl_service.p…"   rl-alpha                                    
+aqi_rl_bravo           aqi_genesis_base   "python rl_service.p…"   rl-bravo 
+aqi_telemetry          aqi_genesis_base   "python telemetry_se…"   telemetry        
+aqi_macro_orchestrator aqi_genesis_base "python main_orchest…"     macro-orchestrator
+
+#View a live stream of all logs combined
+docker compose logs -f
+
+#To view particular service
+docker compose logs -f macro-orchestrator
+docker compose logs -f dashboard
+
+# see how much data storage docker has used
+df -h
